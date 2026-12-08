@@ -24,15 +24,15 @@ public:
          while(low<=high){
             int mid=(low+high)/2;
 
-            int row=maxelement(mat,n,mid); //
+            int col=maxelement(mat,n,mid); //
             
-            int left=mid-1 >= 0 ? mat[row][mid-1]:-1;
-            int right=mid+1< m ? mat[row][mid+1]:-1;
+            int left=mid-1 >= 0 ? mat[col][mid-1]:-1;
+            int right=mid+1< m ? mat[col][mid+1]:-1;
 
-            if(mat[row][mid]> left && mat[row][mid]>right){
-                return {row,mid};
+            if(mat[col][mid]> left && mat[col][mid]>right){
+                return {col,mid};
             }
-            else if(mat[row][mid]<left){
+            else if(mat[col][mid]<left){
                 high=mid-1;
 
             }
